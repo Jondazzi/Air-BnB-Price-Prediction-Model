@@ -24,3 +24,7 @@ Predicting Airbnb listing prices from Los Angeles using machine learning on 45,0
 ## Future Improvements
 - Engineer proximity-to-beach feature from coordinates
 - Better handling of luxury listings (>$500) which hurt overall MAE
+
+
+
+Limitation: Seasonality
